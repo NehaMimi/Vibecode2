@@ -1,0 +1,5 @@
+{
+  "name": "SubSentry: Privacy-First Subscription Tracker",
+  "description": "A client-side only subscription management app for privacy-conscious Indian professionals. Track your recurring payments in INR, USD, EUR, and GBP with renewal alerts, all without your data ever leaving your device.",
+  "requestFramePermissions": []
+}
